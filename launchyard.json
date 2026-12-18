@@ -1,0 +1,94 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Wild Dash",
+    "slug": "wild-dash",
+    "genre": "runner",
+    "seed": 376236968,
+    "os_target": "macos",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "wall_gaps",
+        "name": "Wall Gaps",
+        "desc": "Rows of blocks with gaps to slip through"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "lane_hop",
+        "name": "Lane Hopper",
+        "desc": "Hop between fixed lanes"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "crossing_goal",
+        "name": "Crossing Goal",
+        "desc": "Cross to the top again and again",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. Hold a key to keep moving.",
+          "intro": "Cross the field to the top, again and again. Every crossing is busier."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "neon",
+        "name": "Neon Glow",
+        "desc": "Glowing vector shapes on a dark board",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "frame": "solid",
+          "radius": "10px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ocean_pulse",
+        "name": "Ocean Pulse",
+        "desc": "Sky blue on deep navy, calm sine-wave sound",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#06182B",
+          "danger": "#FB7185",
+          "root": "146.83",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "96",
+          "text": "#DFF3FF",
+          "wave": "Sine"
+        }
+      }
+    },
+    "params": {
+      "hazards": 2,
+      "height": 17,
+      "hue_shift": -23,
+      "lanes": 3,
+      "targets": 4,
+      "tick_ms": 108,
+      "tone_shift": -4,
+      "turn_limit": 625,
+      "width": 13
+    },
+    "description": "Wild Dash is a dodging game with Lane Hopper movement, Wall Gaps as hazards and Crossing Goal rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "f535b13614cd2f00f37c823c7395944884e5b8083721cd58becb9045d7c20a7f",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}

@@ -1,0 +1,28 @@
+[package]
+name = "wild-dash"
+version = "0.1.0"
+edition = "2021"
+description = "Wild Dash is a dodging game with Lane Hopper movement, Wall Gaps as hazards and Crossing Goal rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "wild_dash"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wild-dash"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
